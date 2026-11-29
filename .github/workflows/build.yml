@@ -107,7 +107,7 @@ jobs:
           POSTHOG_CLI_HOST: https://eu.posthog.com
         run: bun .pipeline/tools/release/release-packages/src/sourcemaps/publish.ts --archive
       # The licenses of the Rust crates compiled into shipped binaries, which their packages carry.
-      - uses: taiki-e/install-action@cfdb7ed4ccc7c7dce37759eae89dc5674b469b39 # v2.90.3
+      - uses: taiki-e/install-action@fe3acb53a98b62c772db35de75ce0e4595e7ca8c # v2.90.8
         with:
           tool: cargo-about@0.9.3
       - name: Write third-party notices
